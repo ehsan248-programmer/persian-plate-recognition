@@ -7,7 +7,7 @@ object AppInfo {
     const val VERSION = "5.59"
     const val FULL_NAME = "پلاک‌شناس هوشمند"
     /** لینک سورس همین برنامه؛ بعد از آپلود روی GitHub پر کن (مثلاً https://github.com/نام‌کاربری/plakyab) */
-    const val SOURCE_URL = ""
+    const val SOURCE_URL = "https://github.com/ehsan248-programmer/persian-plate-recognition/tree/main/plakyab-android"
     const val SAFETY_TEXT = "استفاده از این برنامه هنگام رانندگی تحت هیچ شرایطی مجاز نیست. فقط وقتی استفاده کن که خودرو کاملاً متوقف و ایمن است، یا به‌عنوان سرنشین."
     const val REPO_URL = "https://github.com/Mehrdadrahmani/persian-plate-recognition"
     const val LICENSE_URL = "https://www.gnu.org/licenses/agpl-3.0.html"
