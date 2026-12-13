@@ -1,0 +1,20 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+
+# کلید امضا و رمزها هرگز وارد مخزن نشن
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+.kotlin/
+!app/src/main/java/com/golshan/plakyab/data/
+!app/src/main/java/com/golshan/plakyab/data/**

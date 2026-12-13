@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- پیش‌فرض برنامه تیره است؛ پس پنجره‌ی شروع هم تیره می‌شه تا فلش سفید دیده نشه.
+         اگه کاربر تم روشن رو انتخاب کرده باشه، MainActivity پس‌زمینه رو عوض می‌کنه. -->
+    <style name="Theme.Plakyab" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0B1120</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
